@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>specificity</title>
+    <style>
+        #specificity {
+            color: yellow;
+        }
+
+        * {
+            color: brown !important;
+        }
+
+        .specificity {
+            color: blue;
+            color: green;
+        }
+    </style>
+</head>
+
+<body>
+    
+    <!-- 
+    CSS Specificity is a set of rules applied by browsers to determine which CSS rule should be applied to an element
+    when multiple rules could apply. The specificity hierarchy is as follows:
+    0/ important declarations (e.g., !important) have the highest specificity and override all other rules.
+    1/ Inline styles (e.g., style="color: red;") have the highest specificity.
+    2/ IDs (e.g., #specificity) have a higher specificity than classes and elements.
+    3/ Classes (e.g., .specificity) have a higher specificity than elements.
+    4/ Elements (e.g., h1, p) have the lowest specificity. 
+    5/ The universal selector (*) has the lowest specificity and is overridden by all other selectors.
+    -->
+
+    <h1>Specificity 1</h1>
+    <h1>Specificity 2</h1>
+    <h1 id="specificity" class="specificity" style="color: purple;">Specificity 3</h1>
+    <h1>Specificity 4</h1>
+</body>
+
+</html>
